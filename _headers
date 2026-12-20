@@ -1,0 +1,7 @@
+# Netlify headers. The game files keep the same names in every build, so the
+# browser must ask the server each time whether they changed (a cheap check
+# when they did not). A day-long cache kept phones on an old, broken build.
+/play/*
+  Cache-Control: public, max-age=0, must-revalidate
+/play-lite/*
+  Cache-Control: public, max-age=0, must-revalidate

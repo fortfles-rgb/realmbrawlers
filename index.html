@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Realm Brawlers — fantasy platform fighter</title>
+<meta name="description" content="Realm Brawlers: a fantasy platform fighter with 15 fighters and 10 living stages. Play free in your browser or on Android.">
+<meta property="og:title" content="Realm Brawlers">
+<meta property="og:description" content="15 fighters, 10 living stages. Play free in your browser or on Android.">
+<meta property="og:image" content="img/menu.jpg">
+<meta name="theme-color" content="#0d1030">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="play/index.manifest.json">
+<style>
+  :root { --gold:#ffcc52; --gold-dark:#9a661f; --blue:#17265c; --deep:#0d1030; --cream:#fff5dc; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--deep); color:var(--cream);
+    font:600 17px/1.5 "Segoe UI", Roboto, system-ui, sans-serif; }
+  h1, h2, .btn { font-family: Cinzel, "Trajan Pro", Georgia, "Times New Roman", serif; font-weight:800; }
+  a { color:var(--gold); }
+  header { position:relative; min-height:92vh; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; text-align:center; padding:40px 20px;
+    background:linear-gradient(180deg, rgba(13,16,48,.35), rgba(13,16,48,.95)), url(img/menu.jpg) center/cover; }
+  h1 { margin:0; font-size:clamp(46px, 10vw, 108px); line-height:.95; color:var(--gold);
+    text-shadow:0 4px 0 #3a2208, 0 0 30px rgba(0,0,0,.6); letter-spacing:2px; }
+  h1 span { display:block; }
+  .tag { font-size:clamp(17px, 2.6vw, 22px); max-width:640px; margin:18px auto 30px; text-shadow:0 2px 6px #000; }
+  .buttons { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; }
+  .btn { display:inline-block; padding:16px 34px; border-radius:16px; text-decoration:none; font-size:22px;
+    color:var(--cream); background:linear-gradient(#24387e, var(--blue)); border:3px solid var(--gold);
+    box-shadow:0 6px 0 #070a20, 0 10px 24px rgba(0,0,0,.5); transition:transform .12s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn.main { font-size:28px; padding:18px 48px; background:linear-gradient(#ffd96b, #d99a2b); color:#2a1604; }
+  .small { font-size:14px; opacity:.8; margin-top:14px; }
+  section { max-width:1100px; margin:0 auto; padding:60px 20px; }
+  h2 { color:var(--gold); font-size:34px; text-align:center; margin:0 0 26px; }
+  video { width:100%; border-radius:16px; border:3px solid var(--gold-dark); background:#000; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:16px; }
+  .card { text-align:center; }
+  .card img { width:100%; aspect-ratio:300/330; object-fit:cover; border-radius:14px;
+    border:3px solid var(--gold-dark); background:var(--blue); }
+  .card div { margin-top:6px; color:var(--gold); }
+  .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:18px; }
+  .feature { background:rgba(23,38,92,.7); border:2px solid var(--gold-dark); border-radius:16px; padding:20px; }
+  .feature b { color:var(--gold); display:block; font-size:20px; margin-bottom:6px; }
+  .steps li { margin:6px 0; }
+  footer { text-align:center; padding:30px; opacity:.7; font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>REALM</span><span>BRAWLERS</span></h1>
+  <p class="tag">A fantasy platform fighter. Pick one of 15 fighters, jump into 10 living stages and knock everyone off!</p>
+  <div class="buttons">
+    <a class="btn main" id="play" href="play/">▶ PLAY NOW</a>
+    <a class="btn" href="download/RealmBrawlers.apk" download>⬇ ANDROID APP</a>
+    <a class="btn" href="download/RealmBrawlers.exe" download>⬇ WINDOWS</a>
+  </div>
+  <p class="small">Free · plays in the browser on PC and phone (turn your phone sideways) · sign in with email or play as a guest</p>
+</header>
+
+<section>
+  <h2>Trailer</h2>
+  <video src="video/trailer.mp4" poster="img/menu.jpg" controls preload="none" playsinline></video>
+</section>
+
+<section>
+  <h2>15 Fighters</h2>
+  <div class="grid" id="fighters"></div>
+</section>
+
+<section>
+  <h2>What's inside</h2>
+  <div class="features">
+    <div class="feature"><b>Living stages</b>A lava dragon, waking mushrooms, crystal storms… every stage has its own power.</div>
+    <div class="feature"><b>Up to 4 fighters</b>Play 1 vs 1 or a 4-fighter brawl against friends or the computer (5 difficulty levels).</div>
+    <div class="feature"><b>PC and phone</b>Keyboard and mouse, gamepad, or touch with a drag joystick.</div>
+    <div class="feature"><b>Your account</b>Sign in with email and password, or just play as a guest.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Install it like an app</h2>
+  <ul class="steps">
+    <li><b>Android app:</b> tap <a href="download/RealmBrawlers.apk" download>ANDROID APP</a>, open the file and allow "install from this source".</li>
+    <li><b>From the browser (phone or PC):</b> open <a href="play/">PLAY NOW</a>, then in the browser menu choose <b>Add to Home screen</b> / <b>Install app</b>.</li>
+    <li><b>Windows:</b> download <a href="download/RealmBrawlers.exe" download>RealmBrawlers.exe</a> and double-click it. If Windows warns, press <b>More info → Run anyway</b>.</li>
+  </ul>
+</section>
+
+<footer>© 2026 Realm Brawlers</footer>
+
+<script>
+  const fighters = ["shellmaster","blazekunai","thump","frostpike","goldtail","bamboo","spellwing",
+    "spikehammer","tidetrident","emberclaw","digger","goldenclaw","mist","roarfist","leafshot"];
+  // iPhone/iPad Safari can't load the full build (effects module + memory):
+  // send them to the lite build, which plays without the special effects.
+  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) document.querySelectorAll('a[href="play/"]').forEach(a => a.href = "play-lite/");
+  const grid = document.getElementById("fighters");
+  for (const id of fighters) {
+    const name = id.charAt(0).toUpperCase() + id.slice(1);
+    const el = document.createElement("div");
+    el.className = "card";
+    el.innerHTML = `<img src="img/fighters/${id}_card.jpg" alt="${name}" loading="lazy"><div>${name}</div>`;
+    grid.appendChild(el);
+  }
+</script>
+</body>
+</html>
